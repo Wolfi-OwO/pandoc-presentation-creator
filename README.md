@@ -2,6 +2,7 @@
 
 [![pipeline](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/badges/main/pipeline.svg)](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/-/pipelines)
 [![latest-release](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/-/badges/release.svg)](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/-/releases/permalink/latest)
+![Views](https://hits.sh/github.com/Wolfi-OwO/pandoc-presentation-creator.svg?label=views&color=2f6f9f)
 
 **Maintainer:** Phillip Kofler (<koflerphillip@outlook.com>)
 
