@@ -10,7 +10,7 @@
 #          --defaults /opt/pandoc/defaults/beamer.yaml /data/slides/example.md -o /data/output/example.pdf
 
 # Stage 1: Pandoc Binary Extractor
-FROM alpine:3.23.3 AS pandoc-fetcher
+FROM alpine:3.25.0 AS pandoc-fetcher
 ARG PANDOC_VERSION=3.1.11
 RUN apk add --no-cache wget && \
     wget -qO- https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz | \

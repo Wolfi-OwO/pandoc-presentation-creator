@@ -4,7 +4,7 @@
 # Multi-stage base image that serves as foundation for other Dockerfile types.
 
 # Stage 1: Pandoc Binary
-FROM alpine:3.19 AS pandoc-fetcher
+FROM alpine:3.25 AS pandoc-fetcher
 ARG PANDOC_VERSION=3.1.11
 RUN apk add --no-cache wget && \
     wget -qO- https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz | \
