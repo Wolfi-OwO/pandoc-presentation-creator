@@ -180,6 +180,7 @@ prompt_project_configuration() {
     prompt_with_default "Main slide file name" "Example.md" SLIDE_FILE
     prompt_with_default "Output PDF name (without .pdf)" "documentation" output_name
 
+    # shellcheck disable=SC2154  # assigned by prompt_with_default through printf -v
     OUTPUT_FILE="$output_name.pdf"
 }
 
