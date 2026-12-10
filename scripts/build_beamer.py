@@ -14,7 +14,6 @@ import argparse
 import shlex
 import subprocess
 import sys
-from pathlib import Path
 
 BASE_DEFAULTS = "/opt/pandoc/defaults/beamer.yaml"
 
