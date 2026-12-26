@@ -1,4 +1,6 @@
-# Pandoc Presentation Creator
+<p align="center"><img src=".github/brand/cover.png" alt="pandoc-presentation-creator" width="100%"></p>
+
+# <img src=".github/brand/icon.svg" width="32" height="32" alt=""> Pandoc Presentation Creator
 
 [![pipeline](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/badges/main/pipeline.svg)](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/-/pipelines)
 [![latest-release](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/-/badges/release.svg)](https://gitlab.com/WoofiOwO/pandoc-presentation-creator/-/releases/permalink/latest)
