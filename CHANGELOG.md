@@ -1,0 +1,112 @@
+# Changelog
+
+All notable changes to this project, taken from the commit history.
+
+## Unreleased
+
+- Bump alpine from 3.19 to 3.25 in /docker in the docker group (#7)
+- Added the shared Security workflow (#6)
+- Switched the views badge to the visitor count that leaves me out (#5)
+- Added an anonymous views counter badge to the README (#3)
+- Authenticated the gitleaks release lookup so the install no longer fails on rate limits (#2)
+- Added a gitleaks secret scan workflow (#1)
+
+## v3.0.2 - 2026-11-20
+
+- Pointed the install URLs, badges and image names at the real project path, since the old woofi4/public path does not exist
+- Updated docu
+- Added dependency scanning before build and test
+- Added trivy ignore file
+- Removed docker host
+- Added better looking version of buildPDF
+- Corrected to en
+- Corrected test
+- Added to image name
+- Corrected push
+- Added bugfix
+- Added correction
+- Added azure fallback
+- Added gitkeep
+- Corrected all configs
+- Set repo raw url
+- Added example initialization
+- Added build metadata and version labels to Dockerfiles, updated documentation and CI to reflect new build args and usage patterns, added .gitattributes for consistent line endings, and improved VS Code task definitions for local development.
+- Set license
+- Changed to MIT
+- Added better documentary
+- Edit README.md
+- Edit LICENSE
+- Added autofil for vars
+- Added release\_notes.md file
+- Set init to use beamer-full
+- Changed beamer-beamer to beamer-full
+- Added test for docker run
+- Removed reavealJS from the repo
+- Added artifact\_split\_tiles
+- Removed docker pull
+- Fixed
+- Split the big .tar file into small parts and  rebuild it later
+- Removed rules for image and docu change
+- Added run for every mr and main
+- Added revealjs and base build
+- Corrected spelling mistakes
+- Added pipeline and latest-tag badges
+- Added theme support
+- Added custom pandoc metadata schema and added all correct comments
+- Changed authors
+- Removed build for main
+- Added auto release
+- Added release job
+- Set default to latest
+- Added change for tag and main
+- Instead of auto run, set to tag
+- Added option to test-beamer
+- Corrected job
+- Added check for which directory got rebuilded
+- Added optional for needs jobs
+- Added one more example and updated config
+- Added more modern singapore theme
+- Removed auto creation of new git repo
+- Added new init.sh
+- Added new init script
+- Fixed markdown errors
+- Removed test with use of Example.md
+- Updated init.sh and used project files of gitlab directly
+- Added filter for multiple metadata files
+- Added new size for beamer
+- Added new url for docker build
+- Removed stage: document generation
+- Added scripts to change rule
+- Corrected file name
+- Added beamer file back
+- Corrected schema for .gitlab-ci.yml
+- Removed unnecessary files
+- Added configuration for vscode
+- Corrected docker command
+- Added own style with own footer
+- Docker container permission issues in CI/CD tests by using --user root
+- Update: set Madrid theme as default, simplify footer to date | middle | page-number (16:9 format)
+- Added working beamer config
+- Added cache
+- Correct variable syntax and COPY destination paths in Dockerfiles
+- Install Metropolis theme in Docker image, correct COPY paths to use core/
+- Simplify CI/CD to build/test stages, update init.sh for direct Pandoc commands
+- Added init.sh
+- Finalize init.sh: minimal bootstrap that pulls Docker image from registry
+- Industrial-grade presentation engine restructure
+- Added newer version beamer
+- Added improved version of building a powerpoint
+- Updated correct packages
+- Removed non existing packages
+- Added more packages
+- Removed nonexisting packages
+- Added enhanced latex support
+- Added examples with metadata
+- Removed unneeded scripts
+- Removed copy
+- Improved ReadMe.md
+- Removed linting stages
+- Improve GitLab CI YAML lint configuration
+- Add yamllint config and correct YAML lint job
+- Inital project
+- Initial commit
