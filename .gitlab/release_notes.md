@@ -2,20 +2,18 @@
 
 ### Docker Images
 
-- **Beamer:** `${CI_REGISTRY_IMAGE}/beamer-full:${CI_COMMIT_TAG}`
+- **Beamer:** `${CI_REGISTRY_IMAGE}/beamer-full:${TAG_NO_V}`
 - **Beamer (latest):** `${CI_REGISTRY_IMAGE}/beamer-full:latest`
-- **Base:** `${CI_REGISTRY_IMAGE}/beamer-base:${CI_COMMIT_TAG}`
-- **Base (latest):** `${CI_REGISTRY_IMAGE}/beamer-base:latest`
 
 ### Usage
 
 Pull and run the Beamer image:
 
 ```bash
-docker pull ${CI_REGISTRY_IMAGE}/beamer-full:${CI_COMMIT_TAG}
+docker pull ${CI_REGISTRY_IMAGE}/beamer-full:${TAG_NO_V}
 
 docker run --rm -v $(pwd):/data --user root \
-  ${CI_REGISTRY_IMAGE}/beamer-full:${CI_COMMIT_TAG} \
+  ${CI_REGISTRY_IMAGE}/beamer-full:${TAG_NO_V} \
   --defaults /opt/pandoc/defaults/beamer.yaml \
   /data/slides/your-presentation.md \
   -o /data/output/presentation.pdf

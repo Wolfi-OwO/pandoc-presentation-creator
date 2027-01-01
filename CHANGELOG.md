@@ -4,6 +4,8 @@ All notable changes to this project, taken from the commit history.
 
 ## Unreleased
 
+- Bumped alpine from 3.25.0 to 3.25.1 in the fetch stage
+- Corrected the image names in the GitLab release notes
 - Bump alpine from 3.19 to 3.25 in /docker in the docker group (#7)
 - Added the shared Security workflow (#6)
 - Switched the views badge to the visitor count that leaves me out (#5)
